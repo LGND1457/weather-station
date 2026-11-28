@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1795869627,
+ "fetched": 1795898219,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "28/11:54 EST Minor Flood Warning for Warrill Creek",
+   "title": "29/04:55 EST Minor Flood Warning for the Bremer River and Warrill Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-   "date": "Sat, 28 Nov 2026 01:54:36 GMT"
+   "date": "Sat, 28 Nov 2026 18:55:56 GMT"
   },
   {
    "title": "28/09:31 EST Flood Warning for Teviot Brook",
@@ -39,9 +39,9 @@
    "date": "Sat, 28 Nov 2026 01:25:58 GMT"
   },
   {
-   "title": "28/21:41 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Darling Downs and Granite Belt Forecast District.",
+   "title": "29/04:36 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Central Highlands and Coalfields Forecast District.",
    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Sat, 28 Nov 2026 11:41:34 GMT"
+   "date": "Sat, 28 Nov 2026 18:36:27 GMT"
   }
  ]
 }
