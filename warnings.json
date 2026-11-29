@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1795898219,
+ "fetched": 1795916242,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "29/04:55 EST Minor Flood Warning for the Bremer River and Warrill Creek",
+   "title": "29/11:14 EST Moderate Flood Warning for the  Warrill Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-   "date": "Sat, 28 Nov 2026 18:55:56 GMT"
+   "date": "Sun, 29 Nov 2026 01:14:53 GMT"
   },
   {
-   "title": "28/09:31 EST Flood Warning for Teviot Brook",
+   "title": "29/09:31 EST Flood Warning for Teviot Brook",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/logan-albert-river-basin.shtml",
-   "date": "Fri, 27 Nov 2026 23:31:48 GMT"
+   "date": "Sat, 28 Nov 2026 23:31:40 GMT"
   },
   {
    "title": "28/09:04 EST Minor Flood Warning for the Paroo River (QLD)",
@@ -34,14 +34,9 @@
    "date": "Fri, 27 Nov 2026 03:17:35 GMT"
   },
   {
-   "title": "28/11:25 EST Flood Watch for parts of Southern and South East Queensland",
+   "title": "29/11:02 EST Flood Watch for parts of Southern and South East Queensland",
    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20900.html",
-   "date": "Sat, 28 Nov 2026 01:25:58 GMT"
-  },
-  {
-   "title": "29/04:36 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Central Highlands and Coalfields Forecast District.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Sat, 28 Nov 2026 18:36:27 GMT"
+   "date": "Sun, 29 Nov 2026 01:02:54 GMT"
   }
  ]
 }
