@@ -1,12 +1,17 @@
 {
  "ok": true,
- "fetched": 1795944301,
+ "fetched": 1795975458,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "29/18:08 EST Major Flood Warning for the Warrill Creek",
+   "title": "30/03:00 EST Marine Wind Warning Summary for Queensland",
+   "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
+   "date": "Sun, 29 Nov 2026 17:00:14 GMT"
+  },
+  {
+   "title": "29/21:28 EST Moderate Flood Warning for the Warrill Creek and Initial Minor Flood Warning for the Bremer River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-   "date": "Sun, 29 Nov 2026 08:08:38 GMT"
+   "date": "Sun, 29 Nov 2026 11:28:35 GMT"
   },
   {
    "title": "29/09:31 EST Flood Warning for Teviot Brook",
