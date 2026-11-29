@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1795916242,
+ "fetched": 1795944301,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "29/11:14 EST Moderate Flood Warning for the  Warrill Creek",
+   "title": "29/18:08 EST Major Flood Warning for the Warrill Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-   "date": "Sun, 29 Nov 2026 01:14:53 GMT"
+   "date": "Sun, 29 Nov 2026 08:08:38 GMT"
   },
   {
    "title": "29/09:31 EST Flood Warning for Teviot Brook",
@@ -14,14 +14,14 @@
    "date": "Sat, 28 Nov 2026 23:31:40 GMT"
   },
   {
-   "title": "28/09:04 EST Minor Flood Warning for the Paroo River (QLD)",
+   "title": "29/12:49 EST Minor Flood Warning for the Paroo River (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/paroo-river.shtml",
-   "date": "Fri, 27 Nov 2026 23:04:43 GMT"
+   "date": "Sun, 29 Nov 2026 02:49:37 GMT"
   },
   {
-   "title": "28/12:28 EST Moderate Flood Warning for the Bulloo River",
+   "title": "29/12:20 EST Moderate Flood Warning for the Bulloo River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml",
-   "date": "Sat, 28 Nov 2026 02:28:40 GMT"
+   "date": "Sun, 29 Nov 2026 02:20:48 GMT"
   },
   {
    "title": "27/12:55 EST Minor Flood Warning for the Barcoo River and Cooper Creek",
