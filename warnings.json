@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1795996930,
+ "fetched": 1796025693,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "30/09:45 EST Marine Wind Warning Summary for Queensland",
+   "title": "30/15:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Sun, 29 Nov 2026 23:45:04 GMT"
+   "date": "Mon, 30 Nov 2026 05:00:15 GMT"
   },
   {
    "title": "30/08:23 EST Moderate Flood Warning for Warrill Creek and Final Flood Warning for the Bremer River",
@@ -19,24 +19,24 @@
    "date": "Sun, 29 Nov 2026 23:55:52 GMT"
   },
   {
-   "title": "29/12:49 EST Minor Flood Warning for the Paroo River (QLD)",
+   "title": "30/11:50 EST Minor Flood Warning for the Paroo River (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/paroo-river.shtml",
-   "date": "Sun, 29 Nov 2026 02:49:37 GMT"
+   "date": "Mon, 30 Nov 2026 01:50:16 GMT"
   },
   {
-   "title": "29/12:20 EST Moderate Flood Warning for the Bulloo River",
+   "title": "30/11:56 EST Moderate Flood Warning for the Bulloo River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml",
-   "date": "Sun, 29 Nov 2026 02:20:48 GMT"
+   "date": "Mon, 30 Nov 2026 01:56:48 GMT"
   },
   {
-   "title": "27/12:55 EST Minor Flood Warning for the Barcoo River and Cooper Creek",
+   "title": "30/14:15 EST Minor Flood Warning for the Barcoo River and Cooper Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/thomson-barcoo-cooper.shtml",
-   "date": "Fri, 27 Nov 2026 02:55:31 GMT"
+   "date": "Mon, 30 Nov 2026 04:15:49 GMT"
   },
   {
-   "title": "27/13:17 EST Flood Warning for the Diamantina River",
+   "title": "30/11:35 EST Flood Warning for the Diamantina River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/diamantina-river.shtml",
-   "date": "Fri, 27 Nov 2026 03:17:35 GMT"
+   "date": "Mon, 30 Nov 2026 01:35:14 GMT"
   },
   {
    "title": "30/09:41 EST Final Flood Watch for parts of Southern and South East Queensland",
