@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1796025693,
+ "fetched": 1796073489,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "30/15:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "01/05:18 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Mon, 30 Nov 2026 05:00:15 GMT"
+   "date": "Mon, 30 Nov 2026 19:18:35 GMT"
   },
   {
    "title": "30/08:23 EST Moderate Flood Warning for Warrill Creek and Final Flood Warning for the Bremer River",
@@ -17,6 +17,11 @@
    "title": "30/09:55 EST Final Flood Warning for Teviot Brook",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/logan-albert-river-basin.shtml",
    "date": "Sun, 29 Nov 2026 23:55:52 GMT"
+  },
+  {
+   "title": "01/07:07 EST Initial Minor Flood Warning for the Lower Condamine River",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/lower-condamine.shtml",
+   "date": "Mon, 30 Nov 2026 21:07:14 GMT"
   },
   {
    "title": "30/11:50 EST Minor Flood Warning for the Paroo River (QLD)",
