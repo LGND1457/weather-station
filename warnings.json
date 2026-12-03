@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1796197659,
+ "fetched": 1796290129,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "01/15:36 EST Final Flood Warning for Warrill Creek",
-   "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-   "date": "Tue, 01 Dec 2026 05:36:51 GMT"
+   "title": "03/11:19 EST Minor Flood Warning for the Lower Condamine River",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/lower-condamine.shtml",
+   "date": "Thu, 03 Dec 2026 01:19:36 GMT"
   },
   {
-   "title": "02/08:51 EST Minor Flood Warning for the Lower Condamine River",
-   "link": "http://reg.bom.gov.au/qld/warnings/flood/lower-condamine.shtml",
-   "date": "Tue, 01 Dec 2026 22:51:51 GMT"
+   "title": "03/10:10 EST Initial Minor Flood Warning for the Upper Balonne River",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-balonne-and-maranoa-rivers.shtml",
+   "date": "Thu, 03 Dec 2026 00:10:48 GMT"
   },
   {
    "title": "02/16:32 EST Final Flood Warning for the Macintyre River",
@@ -24,9 +24,9 @@
    "date": "Wed, 02 Dec 2026 02:27:47 GMT"
   },
   {
-   "title": "02/09:50 EST Moderate Flood Warning for the Bulloo River",
+   "title": "03/11:59 EST Moderate Flood Warning for the Bulloo River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml",
-   "date": "Tue, 01 Dec 2026 23:50:41 GMT"
+   "date": "Thu, 03 Dec 2026 01:59:27 GMT"
   },
   {
    "title": "02/13:52 EST Final Flood Warning for the Barcoo River and Cooper Creek",
@@ -34,14 +34,19 @@
    "date": "Wed, 02 Dec 2026 03:52:44 GMT"
   },
   {
-   "title": "02/12:55 EST Flood Warning for the Diamantina River",
+   "title": "03/13:55 EST Final Flood Warning for the Diamantina River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/diamantina-river.shtml",
-   "date": "Wed, 02 Dec 2026 02:55:57 GMT"
+   "date": "Thu, 03 Dec 2026 03:55:40 GMT"
   },
   {
-   "title": "02/13:41 EST Heatwave Warning (QLD)",
+   "title": "03/13:23 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Wed, 02 Dec 2026 03:41:34 GMT"
+   "date": "Thu, 03 Dec 2026 03:23:00 GMT"
+  },
+  {
+   "title": "03/17:51 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Maranoa and Warrego and Central West Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Thu, 03 Dec 2026 07:51:46 GMT"
   }
  ]
 }
