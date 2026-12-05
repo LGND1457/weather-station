@@ -1,6 +1,6 @@
 {
  "ok": true,
- "fetched": 1796424388,
+ "fetched": 1796475253,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
@@ -12,11 +12,6 @@
    "title": "05/08:08 EST Minor Flood Warning for the Upper Balonne River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-balonne-and-maranoa-rivers.shtml",
    "date": "Fri, 04 Dec 2026 22:08:55 GMT"
-  },
-  {
-   "title": "02/16:32 EST Final Flood Warning for the Macintyre River",
-   "link": "http://reg.bom.gov.au/qld/warnings/flood/border-rivers.shtml",
-   "date": "Wed, 02 Dec 2026 06:32:35 GMT"
   },
   {
    "title": "05/07:22 EST Minor Flood Warning for the Moonie River",
@@ -34,19 +29,19 @@
    "date": "Fri, 04 Dec 2026 01:45:46 GMT"
   },
   {
-   "title": "02/13:52 EST Final Flood Warning for the Barcoo River and Cooper Creek",
-   "link": "http://reg.bom.gov.au/qld/warnings/flood/thomson-barcoo-cooper.shtml",
-   "date": "Wed, 02 Dec 2026 03:52:44 GMT"
-  },
-  {
    "title": "03/13:55 EST Final Flood Warning for the Diamantina River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/diamantina-river.shtml",
    "date": "Thu, 03 Dec 2026 03:55:40 GMT"
   },
   {
-   "title": "04/13:49 EST Heatwave Warning (QLD)",
+   "title": "05/14:10 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Fri, 04 Dec 2026 03:49:19 GMT"
+   "date": "Sat, 05 Dec 2026 04:10:19 GMT"
+  },
+  {
+   "title": "05/19:52 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Wide Bay and Burnett, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Sat, 05 Dec 2026 09:52:56 GMT"
   }
  ]
 }
