@@ -1,8 +1,13 @@
 {
  "ok": true,
- "fetched": 1796475253,
+ "fetched": 1796504837,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
+  {
+   "title": "06/03:00 EST Marine Wind Warning Summary for Queensland",
+   "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
+   "date": "Sat, 05 Dec 2026 17:00:21 GMT"
+  },
   {
    "title": "05/06:44 EST Final Flood Warning for the Lower Condamine River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/lower-condamine.shtml",
@@ -37,11 +42,6 @@
    "title": "05/14:10 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
    "date": "Sat, 05 Dec 2026 04:10:19 GMT"
-  },
-  {
-   "title": "05/19:52 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Wide Bay and Burnett, Darling Downs and Granite Belt and Southeast Coast Forecast Districts.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Sat, 05 Dec 2026 09:52:56 GMT"
   }
  ]
 }
