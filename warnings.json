@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1796553205,
+ "fetched": 1796583068,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "06/15:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "07/03:29 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Sun, 06 Dec 2026 05:00:09 GMT"
+   "date": "Sun, 06 Dec 2026 17:29:25 GMT"
   },
   {
    "title": "05/06:44 EST Final Flood Warning for the Lower Condamine River",
