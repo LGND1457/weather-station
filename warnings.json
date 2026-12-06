@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1796504837,
+ "fetched": 1796523454,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "06/03:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "06/09:03 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Sat, 05 Dec 2026 17:00:21 GMT"
+   "date": "Sat, 05 Dec 2026 23:03:29 GMT"
   },
   {
    "title": "05/06:44 EST Final Flood Warning for the Lower Condamine River",
@@ -14,9 +14,9 @@
    "date": "Fri, 04 Dec 2026 20:44:43 GMT"
   },
   {
-   "title": "05/08:08 EST Minor Flood Warning for the Upper Balonne River",
+   "title": "06/10:03 EST Minor Flood Warning for the Upper Balonne River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-balonne-and-maranoa-rivers.shtml",
-   "date": "Fri, 04 Dec 2026 22:08:55 GMT"
+   "date": "Sun, 06 Dec 2026 00:03:03 GMT"
   },
   {
    "title": "05/07:22 EST Minor Flood Warning for the Moonie River",
@@ -29,9 +29,9 @@
    "date": "Fri, 04 Dec 2026 02:52:39 GMT"
   },
   {
-   "title": "04/11:45 EST Moderate Flood Warning for the Bulloo River",
+   "title": "06/11:36 EST Moderate Flood Warning for the Bulloo River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bulloo-river.shtml",
-   "date": "Fri, 04 Dec 2026 01:45:46 GMT"
+   "date": "Sun, 06 Dec 2026 01:36:52 GMT"
   },
   {
    "title": "03/13:55 EST Final Flood Warning for the Diamantina River",
