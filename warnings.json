@@ -1,13 +1,8 @@
 {
  "ok": true,
- "fetched": 1796717412,
+ "fetched": 1796761901,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
-  {
-   "title": "08/15:00 EST Marine Wind Warning Summary for Queensland",
-   "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Tue, 08 Dec 2026 05:00:16 GMT"
-  },
   {
    "title": "08/11:50 EST Minor Flood Warning for the Upper Balonne River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-balonne-and-maranoa-rivers.shtml",
