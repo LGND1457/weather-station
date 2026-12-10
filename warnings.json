@@ -1,17 +1,22 @@
 {
  "ok": true,
- "fetched": 1796792422,
+ "fetched": 1796889730,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
+  {
+   "title": "10/07:35 EST Initial Minor Flood Warning for the Lower Condamine River",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/lower-condamine.shtml",
+   "date": "Wed, 09 Dec 2026 21:35:38 GMT"
+  },
   {
    "title": "09/08:38 EST Final Flood Warning for the Upper Balonne River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-balonne-and-maranoa-rivers.shtml",
    "date": "Tue, 08 Dec 2026 22:38:47 GMT"
   },
   {
-   "title": "09/08:32 EST Minor Flood Warning for the Moonie River",
+   "title": "10/07:57 EST Final Flood Warning for the Moonie River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/moonie-river.shtml",
-   "date": "Tue, 08 Dec 2026 22:32:49 GMT"
+   "date": "Wed, 09 Dec 2026 21:57:55 GMT"
   },
   {
    "title": "09/09:54 EST Final Flood Warning for the Paroo River (QLD)",
@@ -24,9 +29,14 @@
    "date": "Mon, 07 Dec 2026 05:16:43 GMT"
   },
   {
-   "title": "09/14:47 EST Heatwave Warning (QLD)",
+   "title": "10/15:22 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Wed, 09 Dec 2026 04:47:06 GMT"
+   "date": "Thu, 10 Dec 2026 05:22:29 GMT"
+  },
+  {
+   "title": "10/17:54 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Central Highlands and Coalfields and Maranoa and Warrego Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Thu, 10 Dec 2026 07:54:02 GMT"
   }
  ]
 }
