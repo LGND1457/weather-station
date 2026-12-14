@@ -1,6 +1,6 @@
 {
  "ok": true,
- "fetched": 1797169784,
+ "fetched": 1797223221,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
@@ -9,9 +9,9 @@
    "date": "Fri, 11 Dec 2026 04:16:46 GMT"
   },
   {
-   "title": "13/13:28 EST Heatwave Warning (QLD)",
+   "title": "14/13:51 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Sun, 13 Dec 2026 03:28:22 GMT"
+   "date": "Mon, 14 Dec 2026 03:51:06 GMT"
   }
  ]
 }
