@@ -1,22 +1,12 @@
 {
  "ok": true,
- "fetched": 1797406224,
+ "fetched": 1797445242,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
    "title": "16/13:33 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
    "date": "Wed, 16 Dec 2026 03:33:19 GMT"
-  },
-  {
-   "title": "16/17:14 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Southeast Coast Forecast District.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Wed, 16 Dec 2026 07:14:44 GMT"
-  },
-  {
-   "title": "16/17:17 EST \n                Severe Thunderstorm Warning - Southeast Queensland\n            \nfor \n                parts of Somerset, Brisbane City and Moreton Bay Council Areas.",
-   "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
-   "date": "Wed, 16 Dec 2026 07:17:30 GMT"
   }
  ]
 }
