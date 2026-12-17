@@ -1,6 +1,6 @@
 {
  "ok": true,
- "fetched": 1797532690,
+ "fetched": 1797546513,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
@@ -12,11 +12,6 @@
    "title": "17/14:56 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
    "date": "Thu, 17 Dec 2026 04:56:02 GMT"
-  },
-  {
-   "title": "18/01:16 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Maranoa and Warrego and Darling Downs and Granite Belt Forecast Districts.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Thu, 17 Dec 2026 15:16:53 GMT"
   }
  ]
 }
