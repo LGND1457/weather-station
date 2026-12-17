@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1797467309,
+ "fetched": 1797488775,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "17/06:44 EST Flood Warning for Teviot Brook",
+   "title": "17/15:53 EST Final Flood Warning for Teviot Brook",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/logan-albert-river-basin.shtml",
-   "date": "Wed, 16 Dec 2026 20:44:40 GMT"
+   "date": "Thu, 17 Dec 2026 05:53:38 GMT"
   },
   {
-   "title": "16/13:33 EST Heatwave Warning (QLD)",
+   "title": "17/14:56 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Wed, 16 Dec 2026 03:33:19 GMT"
+   "date": "Thu, 17 Dec 2026 04:56:02 GMT"
   }
  ]
 }
