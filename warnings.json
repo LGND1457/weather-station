@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1797722217,
+ "fetched": 1797731976,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "20/09:03 EST Marine Wind Warning Summary for Queensland",
+   "title": "20/10:12 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Sat, 19 Dec 2026 23:03:55 GMT"
+   "date": "Sun, 20 Dec 2026 00:12:08 GMT"
   },
   {
    "title": "19/14:20 EST Heatwave Warning (QLD)",
