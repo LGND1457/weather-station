@@ -1,8 +1,13 @@
 {
  "ok": true,
- "fetched": 1797775347,
+ "fetched": 1797834421,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
+  {
+   "title": "21/13:23 EST Initial Minor Flood Warning for Wallam Creek",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/wallam-mungallala-creeks.shtml",
+   "date": "Mon, 21 Dec 2026 03:23:49 GMT"
+  },
   {
    "title": "20/14:12 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
