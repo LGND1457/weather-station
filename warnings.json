@@ -1,27 +1,32 @@
 {
  "ok": true,
- "fetched": 1797910796,
+ "fetched": 1797936491,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "22/07:43 EST Initial Minor Flood Warning for the Maroochy and Noosa Rivers",
+   "title": "22/14:52 EST Initial Minor Flood Warning for the Mary River",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/mary-river.shtml",
+   "date": "Tue, 22 Dec 2026 04:52:47 GMT"
+  },
+  {
+   "title": "22/15:35 EST Minor Flood Warning for the Maroochy and Noosa Rivers",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/noosa-and-maroochy-river.shtml",
-   "date": "Mon, 21 Dec 2026 21:43:45 GMT"
+   "date": "Tue, 22 Dec 2026 05:35:49 GMT"
   },
   {
-   "title": "22/05:53 EST Minor Flood Warning for Wallam Creek",
+   "title": "22/15:38 EST Final Flood Warning for the Wallam Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/wallam-mungallala-creeks.shtml",
-   "date": "Mon, 21 Dec 2026 19:53:51 GMT"
+   "date": "Tue, 22 Dec 2026 05:38:48 GMT"
   },
   {
-   "title": "22/12:19 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Wide Bay and Burnett and Southeast Coast Forecast Districts.",
+   "title": "22/13:49 EST Heatwave Warning (QLD)",
+   "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
+   "date": "Tue, 22 Dec 2026 03:49:59 GMT"
+  },
+  {
+   "title": "22/20:38 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Central Highlands and Coalfields and Capricornia Forecast Districts.",
    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Tue, 22 Dec 2026 02:19:51 GMT"
-  },
-  {
-   "title": "22/13:30 EST \n                Severe Thunderstorm Warning - Southeast Queensland\n            \nfor \n                Noosa and parts of Sunshine Coast and Gympie Council Areas.",
-   "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
-   "date": "Tue, 22 Dec 2026 03:30:27 GMT"
+   "date": "Tue, 22 Dec 2026 10:38:38 GMT"
   }
  ]
 }
