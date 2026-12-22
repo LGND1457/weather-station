@@ -1,6 +1,6 @@
 {
  "ok": true,
- "fetched": 1797936491,
+ "fetched": 1797961433,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
@@ -22,11 +22,6 @@
    "title": "22/13:49 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
    "date": "Tue, 22 Dec 2026 03:49:59 GMT"
-  },
-  {
-   "title": "22/20:38 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Central Highlands and Coalfields and Capricornia Forecast Districts.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Tue, 22 Dec 2026 10:38:38 GMT"
   }
  ]
 }
