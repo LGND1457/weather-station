@@ -1,6 +1,6 @@
 {
  "ok": true,
- "fetched": 1797893568,
+ "fetched": 1797910796,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
@@ -12,6 +12,16 @@
    "title": "22/05:53 EST Minor Flood Warning for Wallam Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/wallam-mungallala-creeks.shtml",
    "date": "Mon, 21 Dec 2026 19:53:51 GMT"
+  },
+  {
+   "title": "22/12:19 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Wide Bay and Burnett and Southeast Coast Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Tue, 22 Dec 2026 02:19:51 GMT"
+  },
+  {
+   "title": "22/13:30 EST \n                Severe Thunderstorm Warning - Southeast Queensland\n            \nfor \n                Noosa and parts of Sunshine Coast and Gympie Council Areas.",
+   "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
+   "date": "Tue, 22 Dec 2026 03:30:27 GMT"
   }
  ]
 }
