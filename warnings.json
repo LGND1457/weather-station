@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1797961433,
+ "fetched": 1797978621,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "22/14:52 EST Initial Minor Flood Warning for the Mary River",
+   "title": "23/07:26 EST Minor Flood Warning for the Mary River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/mary-river.shtml",
-   "date": "Tue, 22 Dec 2026 04:52:47 GMT"
+   "date": "Tue, 22 Dec 2026 21:26:44 GMT"
   },
   {
    "title": "22/15:35 EST Minor Flood Warning for the Maroochy and Noosa Rivers",
