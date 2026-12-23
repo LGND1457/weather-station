@@ -1,17 +1,22 @@
 {
  "ok": true,
- "fetched": 1797978621,
+ "fetched": 1798018277,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "23/07:26 EST Minor Flood Warning for the Mary River",
+   "title": "23/19:25 EST Minor Flood Warning for the Mary River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/mary-river.shtml",
-   "date": "Tue, 22 Dec 2026 21:26:44 GMT"
+   "date": "Wed, 23 Dec 2026 09:25:59 GMT"
   },
   {
-   "title": "22/15:35 EST Minor Flood Warning for the Maroochy and Noosa Rivers",
+   "title": "23/15:07 EST Minor Flood Warning for the Maroochy and Noosa Rivers",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/noosa-and-maroochy-river.shtml",
-   "date": "Tue, 22 Dec 2026 05:35:49 GMT"
+   "date": "Wed, 23 Dec 2026 05:07:43 GMT"
+  },
+  {
+   "title": "23/16:10 EST Initial Minor Flood Warning for the Stanley River",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-brisbane-river-basin.shtml",
+   "date": "Wed, 23 Dec 2026 06:10:57 GMT"
   },
   {
    "title": "22/15:38 EST Final Flood Warning for the Wallam Creek",
@@ -19,9 +24,14 @@
    "date": "Tue, 22 Dec 2026 05:38:48 GMT"
   },
   {
-   "title": "22/13:49 EST Heatwave Warning (QLD)",
+   "title": "23/13:34 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Tue, 22 Dec 2026 03:49:59 GMT"
+   "date": "Wed, 23 Dec 2026 03:34:27 GMT"
+  },
+  {
+   "title": "23/17:09 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Maranoa and Warrego and Darling Downs and Granite Belt Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Wed, 23 Dec 2026 07:09:43 GMT"
   }
  ]
 }
