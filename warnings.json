@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1798062479,
+ "fetched": 1798077556,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "24/03:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "24/10:08 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Wed, 23 Dec 2026 17:00:16 GMT"
+   "date": "Thu, 24 Dec 2026 00:08:39 GMT"
   },
   {
-   "title": "23/19:25 EST Minor Flood Warning for the Mary River",
+   "title": "24/08:18 EST Moderate Flood Warning for the Mary River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/mary-river.shtml",
-   "date": "Wed, 23 Dec 2026 09:25:59 GMT"
+   "date": "Wed, 23 Dec 2026 22:18:39 GMT"
   },
   {
    "title": "23/15:07 EST Minor Flood Warning for the Maroochy and Noosa Rivers",
@@ -19,9 +19,9 @@
    "date": "Wed, 23 Dec 2026 05:07:43 GMT"
   },
   {
-   "title": "23/16:10 EST Initial Minor Flood Warning for the Stanley River",
+   "title": "24/11:03 EST Final Flood Warning for the Stanley River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-brisbane-river-basin.shtml",
-   "date": "Wed, 23 Dec 2026 06:10:57 GMT"
+   "date": "Thu, 24 Dec 2026 01:03:00 GMT"
   },
   {
    "title": "22/15:38 EST Final Flood Warning for the Wallam Creek",
