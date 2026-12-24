@@ -1,22 +1,22 @@
 {
  "ok": true,
- "fetched": 1798077556,
+ "fetched": 1798101541,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "24/10:08 EST Marine Wind Warning Summary for Queensland",
+   "title": "24/15:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Thu, 24 Dec 2026 00:08:39 GMT"
+   "date": "Thu, 24 Dec 2026 05:00:13 GMT"
   },
   {
-   "title": "24/08:18 EST Moderate Flood Warning for the Mary River",
+   "title": "24/18:26 EST Moderate Flood Warning for the Mary River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/mary-river.shtml",
-   "date": "Wed, 23 Dec 2026 22:18:39 GMT"
+   "date": "Thu, 24 Dec 2026 08:26:43 GMT"
   },
   {
-   "title": "23/15:07 EST Minor Flood Warning for the Maroochy and Noosa Rivers",
+   "title": "24/12:29 EST Final Flood Warning for the Maroochy and Noosa Rivers",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/noosa-and-maroochy-river.shtml",
-   "date": "Wed, 23 Dec 2026 05:07:43 GMT"
+   "date": "Thu, 24 Dec 2026 02:29:39 GMT"
   },
   {
    "title": "24/11:03 EST Final Flood Warning for the Stanley River",
@@ -29,9 +29,14 @@
    "date": "Tue, 22 Dec 2026 05:38:48 GMT"
   },
   {
-   "title": "23/13:34 EST Heatwave Warning (QLD)",
+   "title": "24/14:58 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Wed, 23 Dec 2026 03:34:27 GMT"
+   "date": "Thu, 24 Dec 2026 04:58:04 GMT"
+  },
+  {
+   "title": "24/18:30 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of North Tropical Coast and Tablelands and Wide Bay and Burnett Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Thu, 24 Dec 2026 08:30:33 GMT"
   }
  ]
 }
