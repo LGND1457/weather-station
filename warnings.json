@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1798101541,
+ "fetched": 1798127733,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "24/15:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "24/21:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Thu, 24 Dec 2026 05:00:13 GMT"
+   "date": "Thu, 24 Dec 2026 11:00:14 GMT"
   },
   {
    "title": "24/18:26 EST Moderate Flood Warning for the Mary River",
@@ -32,11 +32,6 @@
    "title": "24/14:58 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
    "date": "Thu, 24 Dec 2026 04:58:04 GMT"
-  },
-  {
-   "title": "24/18:30 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of North Tropical Coast and Tablelands and Wide Bay and Burnett Forecast Districts.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Thu, 24 Dec 2026 08:30:33 GMT"
   }
  ]
 }
