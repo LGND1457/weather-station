@@ -1,12 +1,17 @@
 {
  "ok": true,
- "fetched": 1798161196,
+ "fetched": 1798184584,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "25/10:04 EST Marine Wind Warning Summary for Queensland",
+   "title": "25/16:44 EST Tropical Cyclone Advice",
+   "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.html",
+   "date": "Fri, 25 Dec 2026 06:44:42 GMT"
+  },
+  {
+   "title": "25/15:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Fri, 25 Dec 2026 00:04:27 GMT"
+   "date": "Fri, 25 Dec 2026 05:00:11 GMT"
   },
   {
    "title": "25/09:35 EST Minor Flood Warning for the Mary River",
@@ -14,24 +19,19 @@
    "date": "Thu, 24 Dec 2026 23:35:45 GMT"
   },
   {
-   "title": "24/12:29 EST Final Flood Warning for the Maroochy and Noosa Rivers",
-   "link": "http://reg.bom.gov.au/qld/warnings/flood/noosa-and-maroochy-river.shtml",
-   "date": "Thu, 24 Dec 2026 02:29:39 GMT"
-  },
-  {
-   "title": "24/11:03 EST Final Flood Warning for the Stanley River",
-   "link": "http://reg.bom.gov.au/qld/warnings/flood/upper-brisbane-river-basin.shtml",
-   "date": "Thu, 24 Dec 2026 01:03:00 GMT"
-  },
-  {
    "title": "22/15:38 EST Final Flood Warning for the Wallam Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/wallam-mungallala-creeks.shtml",
    "date": "Tue, 22 Dec 2026 05:38:48 GMT"
   },
   {
-   "title": "24/14:58 EST Heatwave Warning (QLD)",
+   "title": "25/13:25 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Thu, 24 Dec 2026 04:58:04 GMT"
+   "date": "Fri, 25 Dec 2026 03:25:17 GMT"
+  },
+  {
+   "title": "25/16:56 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
+   "link": "http://reg.bom.gov.au/products/IDQ65002.shtml",
+   "date": "Fri, 25 Dec 2026 06:56:28 GMT"
   }
  ]
 }
