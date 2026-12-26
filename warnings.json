@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1798245170,
+ "fetched": 1798266945,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "26/04:48 EST Tropical Cyclone Advice",
+   "title": "26/10:55 EST Tropical Cyclone Advice",
    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.html",
-   "date": "Fri, 25 Dec 2026 18:48:39 GMT"
+   "date": "Sat, 26 Dec 2026 00:55:25 GMT"
   },
   {
-   "title": "26/09:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "26/15:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Fri, 25 Dec 2026 23:00:12 GMT"
+   "date": "Sat, 26 Dec 2026 05:00:15 GMT"
   },
   {
    "title": "26/10:24 EST Final Flood Warning for the Mary River",
@@ -19,14 +19,24 @@
    "date": "Sat, 26 Dec 2026 00:24:39 GMT"
   },
   {
-   "title": "25/13:25 EST Heatwave Warning (QLD)",
-   "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Fri, 25 Dec 2026 03:25:17 GMT"
+   "title": "26/12:58 EST Initial Flood Watch for parts of the Eastern Cape York Peninsula and North Tropical Coast",
+   "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20900.html",
+   "date": "Sat, 26 Dec 2026 02:58:45 GMT"
   },
   {
-   "title": "26/04:52 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
+   "title": "26/13:10 EST Heatwave Warning (QLD)",
+   "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
+   "date": "Sat, 26 Dec 2026 03:10:33 GMT"
+  },
+  {
+   "title": "26/15:09 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Peninsula, North Tropical Coast and Tablelands and Northern Goldfields and Upper Flinders Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Sat, 26 Dec 2026 05:09:34 GMT"
+  },
+  {
+   "title": "26/11:02 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
    "link": "http://reg.bom.gov.au/products/IDQ65002.shtml",
-   "date": "Fri, 25 Dec 2026 18:52:48 GMT"
+   "date": "Sat, 26 Dec 2026 01:02:38 GMT"
   }
  ]
 }
