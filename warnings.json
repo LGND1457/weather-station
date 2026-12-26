@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1798292457,
+ "fetched": 1798309657,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "26/22:48 EST Tropical Cyclone Advice",
+   "title": "27/01:40 EST Tropical Cyclone Advice",
    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.html",
-   "date": "Sat, 26 Dec 2026 12:48:34 GMT"
+   "date": "Sat, 26 Dec 2026 15:40:37 GMT"
   },
   {
-   "title": "26/23:19 EST Marine Wind Warning Summary for Queensland",
+   "title": "27/03:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Sat, 26 Dec 2026 13:19:12 GMT"
+   "date": "Sat, 26 Dec 2026 17:00:20 GMT"
   },
   {
    "title": "26/10:24 EST Final Flood Warning for the Mary River",
@@ -29,9 +29,9 @@
    "date": "Sat, 26 Dec 2026 03:10:33 GMT"
   },
   {
-   "title": "26/22:49 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
+   "title": "27/01:40 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
    "link": "http://reg.bom.gov.au/products/IDQ65002.shtml",
-   "date": "Sat, 26 Dec 2026 12:49:19 GMT"
+   "date": "Sat, 26 Dec 2026 15:40:56 GMT"
   }
  ]
 }
