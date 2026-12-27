@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1798399479,
+ "fetched": 1798412764,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "28/04:36 EST Tropical Cyclone Advice",
+   "title": "28/08:12 EST Tropical Cyclone Advice",
    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.html",
-   "date": "Sun, 27 Dec 2026 18:36:27 GMT"
+   "date": "Sun, 27 Dec 2026 22:12:46 GMT"
   },
   {
    "title": "28/05:13 EST Marine Wind Warning Summary for Queensland",
@@ -24,9 +24,14 @@
    "date": "Sun, 27 Dec 2026 04:14:56 GMT"
   },
   {
-   "title": "28/04:35 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
+   "title": "28/08:02 EST \n                Severe Weather Warning\n            \nfor \n                parts of Peninsula and North Tropical Coast and Tablelands Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21037.shtml",
+   "date": "Sun, 27 Dec 2026 22:02:56 GMT"
+  },
+  {
+   "title": "28/08:10 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
    "link": "http://reg.bom.gov.au/products/IDQ65002.shtml",
-   "date": "Sun, 27 Dec 2026 18:35:07 GMT"
+   "date": "Sun, 27 Dec 2026 22:10:10 GMT"
   }
  ]
 }
