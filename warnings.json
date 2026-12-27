@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1798383189,
+ "fetched": 1798399479,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "27/22:59 EST Tropical Cyclone Advice",
+   "title": "28/04:36 EST Tropical Cyclone Advice",
    "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.html",
-   "date": "Sun, 27 Dec 2026 12:59:37 GMT"
+   "date": "Sun, 27 Dec 2026 18:36:27 GMT"
   },
   {
-   "title": "27/23:27 EST Marine Wind Warning Summary for Queensland",
+   "title": "28/05:13 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Sun, 27 Dec 2026 13:27:08 GMT"
+   "date": "Sun, 27 Dec 2026 19:13:50 GMT"
   },
   {
    "title": "27/12:06 EST Flood Watch for parts of the Eastern Cape York Peninsula and North Tropical Coast",
@@ -24,9 +24,9 @@
    "date": "Sun, 27 Dec 2026 04:14:56 GMT"
   },
   {
-   "title": "27/22:57 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
+   "title": "28/04:35 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
    "link": "http://reg.bom.gov.au/products/IDQ65002.shtml",
-   "date": "Sun, 27 Dec 2026 12:57:38 GMT"
+   "date": "Sun, 27 Dec 2026 18:35:07 GMT"
   }
  ]
 }
