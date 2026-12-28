@@ -1,17 +1,12 @@
 {
  "ok": true,
- "fetched": 1798453657,
+ "fetched": 1798491611,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "28/15:43 EST Marine Wind Warning Summary for Queensland",
-   "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Mon, 28 Dec 2026 05:43:30 GMT"
-  },
-  {
-   "title": "28/13:39 EST Initial Minor Flood Warning for the Daintree River and Initial Flood Warning for the Mossman River",
+   "title": "28/20:33 EST Minor Flood Warning for the Daintree River and Flood Warning for the Mossman River",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/daintree-river.shtml",
-   "date": "Mon, 28 Dec 2026 03:39:48 GMT"
+   "date": "Mon, 28 Dec 2026 10:33:37 GMT"
   },
   {
    "title": "28/12:05 EST Flood Watch for parts of the East and West Cape York Peninsula and parts of the North Tropical Coast",
@@ -24,14 +19,9 @@
    "date": "Mon, 28 Dec 2026 03:39:21 GMT"
   },
   {
-   "title": "28/19:29 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Central Highlands and Coalfields, Central West, Channel Country, Maranoa and Warrego and Darling Downs and Granite Belt Forecast Districts.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Mon, 28 Dec 2026 09:29:33 GMT"
-  },
-  {
-   "title": "28/16:49 EST \n                Severe Weather Warning\n            \nfor \n                parts of North Tropical Coast and Tablelands and Peninsula Forecast Districts.",
+   "title": "28/22:49 EST \n                Cancellation of Severe Weather Warning\n            \nfor \n                Peninsula and North Tropical Coast and Tablelands Forecast Districts.",
    "link": "http://reg.bom.gov.au/products/IDQ21037.shtml",
-   "date": "Mon, 28 Dec 2026 06:49:26 GMT"
+   "date": "Mon, 28 Dec 2026 12:49:02 GMT"
   }
  ]
 }
