@@ -1,17 +1,17 @@
 {
  "ok": true,
- "fetched": 1798426052,
+ "fetched": 1798453657,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "28/08:12 EST Tropical Cyclone Advice",
-   "link": "https://reg.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.html",
-   "date": "Sun, 27 Dec 2026 22:12:46 GMT"
+   "title": "28/15:43 EST Marine Wind Warning Summary for Queensland",
+   "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
+   "date": "Mon, 28 Dec 2026 05:43:30 GMT"
   },
   {
-   "title": "28/12:12 EST Marine Wind Warning Summary for Queensland",
-   "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Mon, 28 Dec 2026 02:12:42 GMT"
+   "title": "28/13:39 EST Initial Minor Flood Warning for the Daintree River and Initial Flood Warning for the Mossman River",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/daintree-river.shtml",
+   "date": "Mon, 28 Dec 2026 03:39:48 GMT"
   },
   {
    "title": "28/12:05 EST Flood Watch for parts of the East and West Cape York Peninsula and parts of the North Tropical Coast",
@@ -19,19 +19,19 @@
    "date": "Mon, 28 Dec 2026 02:05:53 GMT"
   },
   {
-   "title": "27/14:14 EST Heatwave Warning (QLD)",
+   "title": "28/13:39 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Sun, 27 Dec 2026 04:14:56 GMT"
+   "date": "Mon, 28 Dec 2026 03:39:21 GMT"
   },
   {
-   "title": "28/10:53 EST \n                Severe Weather Warning\n            \nfor \n                parts of Peninsula and North Tropical Coast and Tablelands Forecast Districts.",
+   "title": "28/19:29 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Central Highlands and Coalfields, Central West, Channel Country, Maranoa and Warrego and Darling Downs and Granite Belt Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Mon, 28 Dec 2026 09:29:33 GMT"
+  },
+  {
+   "title": "28/16:49 EST \n                Severe Weather Warning\n            \nfor \n                parts of North Tropical Coast and Tablelands and Peninsula Forecast Districts.",
    "link": "http://reg.bom.gov.au/products/IDQ21037.shtml",
-   "date": "Mon, 28 Dec 2026 00:53:26 GMT"
-  },
-  {
-   "title": "28/08:10 EST Tropical Cyclone Forecast Track Map \u2013 Qld",
-   "link": "http://reg.bom.gov.au/products/IDQ65002.shtml",
-   "date": "Sun, 27 Dec 2026 22:10:10 GMT"
+   "date": "Mon, 28 Dec 2026 06:49:26 GMT"
   }
  ]
 }
