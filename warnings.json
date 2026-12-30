@@ -1,6 +1,6 @@
 {
  "ok": true,
- "fetched": 1798614722,
+ "fetched": 1798643771,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
@@ -9,9 +9,14 @@
    "date": "Wed, 30 Dec 2026 04:04:42 GMT"
   },
   {
-   "title": "30/15:56 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of North Tropical Coast and Tablelands, Northern Goldfields and Upper Flinders, Herbert and Lower Burdekin, Central Highlands and Coalfields and Central West Forecast Districts.",
+   "title": "31/00:55 EST \n                Severe Thunderstorm Warning\n            \nfor \n                parts of Southeast Coast and Darling Downs and Granite Belt Forecast Districts.",
    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Wed, 30 Dec 2026 05:56:00 GMT"
+   "date": "Wed, 30 Dec 2026 14:55:09 GMT"
+  },
+  {
+   "title": "31/01:14 EST \n                Severe Thunderstorm Warning - Southeast Queensland\n            \nfor \n                Ipswich, Scenic Rim and parts of Logan, Somerset, Lockyer Valley, Gold Coast and Brisbane City Council Areas.",
+   "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
+   "date": "Wed, 30 Dec 2026 15:14:08 GMT"
   }
  ]
 }
