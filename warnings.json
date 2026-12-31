@@ -1,17 +1,27 @@
 {
  "ok": true,
- "fetched": 1798681881,
+ "fetched": 1798707363,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "31/10:55 EST Marine Wind Warning Summary for Queensland",
+   "title": "31/15:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Thu, 31 Dec 2026 00:55:11 GMT"
+   "date": "Thu, 31 Dec 2026 05:00:12 GMT"
   },
   {
-   "title": "30/14:04 EST Heatwave Warning (QLD)",
+   "title": "31/12:20 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Wed, 30 Dec 2026 04:04:42 GMT"
+   "date": "Thu, 31 Dec 2026 02:20:42 GMT"
+  },
+  {
+   "title": "31/18:22 EST \n                Severe Thunderstorm Warning\n            \nfor \n                Darling Downs and Granite Belt and parts of Central Highlands and Coalfields, Capricornia, Wide Bay and Burnett, Maranoa and Warrego and Central West Forecast Districts.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Thu, 31 Dec 2026 08:22:24 GMT"
+  },
+  {
+   "title": "31/18:26 EST \n                Severe Thunderstorm Warning - Southeast Queensland\n            \nfor \n                parts of Southern Downs Council Area.",
+   "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
+   "date": "Thu, 31 Dec 2026 08:26:08 GMT"
   }
  ]
 }
