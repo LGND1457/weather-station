@@ -1,12 +1,17 @@
 {
  "ok": true,
- "fetched": 1798707363,
+ "fetched": 1798736319,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "31/15:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "31/22:59 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Thu, 31 Dec 2026 05:00:12 GMT"
+   "date": "Thu, 31 Dec 2026 12:59:42 GMT"
+  },
+  {
+   "title": "31/21:56 EST Initial Minor Flood Warning for Warrill Creek",
+   "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
+   "date": "Thu, 31 Dec 2026 11:56:56 GMT"
   },
   {
    "title": "31/12:20 EST Heatwave Warning (QLD)",
@@ -14,14 +19,9 @@
    "date": "Thu, 31 Dec 2026 02:20:42 GMT"
   },
   {
-   "title": "31/18:22 EST \n                Severe Thunderstorm Warning\n            \nfor \n                Darling Downs and Granite Belt and parts of Central Highlands and Coalfields, Capricornia, Wide Bay and Burnett, Maranoa and Warrego and Central West Forecast Districts.",
+   "title": "31/23:50 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Wide Bay and Burnett and Southeast Coast Forecast Districts.",
    "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Thu, 31 Dec 2026 08:22:24 GMT"
-  },
-  {
-   "title": "31/18:26 EST \n                Severe Thunderstorm Warning - Southeast Queensland\n            \nfor \n                parts of Southern Downs Council Area.",
-   "link": "http://reg.bom.gov.au/products/IDQ21035.shtml",
-   "date": "Thu, 31 Dec 2026 08:26:08 GMT"
+   "date": "Thu, 31 Dec 2026 13:50:49 GMT"
   }
  ]
 }
