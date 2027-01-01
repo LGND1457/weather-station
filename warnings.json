@@ -1,27 +1,32 @@
 {
  "ok": true,
- "fetched": 1798773105,
+ "fetched": 1798802292,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "01/09:00 EST Marine Wind Warning Summary for Queensland",
+   "title": "01/21:05 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Thu, 31 Dec 2026 23:00:17 GMT"
+   "date": "Fri, 01 Jan 2027 11:05:31 GMT"
   },
   {
-   "title": "01/10:34 EST Moderate Flood Warning for Warrill Creek",
+   "title": "01/16:51 EST Minor Flood Warning for Warrill Creek",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/bremer-river-and-warrill-creek.shtml",
-   "date": "Fri, 01 Jan 2027 00:34:37 GMT"
+   "date": "Fri, 01 Jan 2027 06:51:46 GMT"
   },
   {
-   "title": "01/06:35 EST Initial  Flood Warning for the Teviot Brook",
+   "title": "01/13:32 EST Flood Warning for the Teviot Brook",
    "link": "http://reg.bom.gov.au/qld/warnings/flood/logan-albert-river-basin.shtml",
-   "date": "Thu, 31 Dec 2026 20:35:38 GMT"
+   "date": "Fri, 01 Jan 2027 03:32:47 GMT"
   },
   {
-   "title": "31/12:20 EST Heatwave Warning (QLD)",
+   "title": "01/13:53 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
-   "date": "Thu, 31 Dec 2026 02:20:42 GMT"
+   "date": "Fri, 01 Jan 2027 03:53:46 GMT"
+  },
+  {
+   "title": "01/18:29 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Central Highlands and Coalfields Forecast District.",
+   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
+   "date": "Fri, 01 Jan 2027 08:29:07 GMT"
   }
  ]
 }
