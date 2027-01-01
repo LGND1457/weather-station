@@ -1,12 +1,12 @@
 {
  "ok": true,
- "fetched": 1798802292,
+ "fetched": 1798829717,
  "source": "http://www.bom.gov.au/fwo/IDZ00056.warnings_qld.xml",
  "items": [
   {
-   "title": "01/21:05 EST Marine Wind Warning Summary for Queensland",
+   "title": "02/03:00 EST Marine Wind Warning Summary for Queensland",
    "link": "http://reg.bom.gov.au/qld/warnings/marinewind.shtml",
-   "date": "Fri, 01 Jan 2027 11:05:31 GMT"
+   "date": "Fri, 01 Jan 2027 17:00:13 GMT"
   },
   {
    "title": "01/16:51 EST Minor Flood Warning for Warrill Creek",
@@ -22,11 +22,6 @@
    "title": "01/13:53 EST Heatwave Warning (QLD)",
    "link": "http://reg.bom.gov.au/qld/warnings/heatwave.shtml",
    "date": "Fri, 01 Jan 2027 03:53:46 GMT"
-  },
-  {
-   "title": "01/18:29 EST \n                Cancellation of Severe Thunderstorm Warning\n            \nfor \n                Central Highlands and Coalfields Forecast District.",
-   "link": "http://reg.bom.gov.au/products/IDQ21033.shtml",
-   "date": "Fri, 01 Jan 2027 08:29:07 GMT"
   }
  ]
 }
